@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="シンプルなポモドーロタイマー。作業・休憩・長休憩のサイクルで集中力を高めます。">
   <title>ポモドーロタイマー</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -268,9 +269,9 @@
   <h1>ポモドーロタイマー</h1>
 
   <div class="mode-tabs">
-    <button class="mode-tab active" data-mode="work">作業</button>
-    <button class="mode-tab" data-mode="break">休憩</button>
-    <button class="mode-tab" data-mode="longbreak">長休憩</button>
+    <button type="button" class="mode-tab active" data-mode="work">作業</button>
+    <button type="button" class="mode-tab" data-mode="break">休憩</button>
+    <button type="button" class="mode-tab" data-mode="longbreak">長休憩</button>
   </div>
 
   <div class="timer-ring">
@@ -285,15 +286,15 @@
   </div>
 
   <div class="controls">
-    <button class="btn-icon" id="btn-skip" title="スキップ">⏭</button>
-    <button class="btn-main" id="btn-play">▶</button>
-    <button class="btn-icon" id="btn-reset" title="リセット">↺</button>
+    <button type="button" class="btn-icon" id="btn-skip" title="スキップ" aria-label="スキップ">⏭</button>
+    <button type="button" class="btn-main" id="btn-play" aria-label="スタート">▶</button>
+    <button type="button" class="btn-icon" id="btn-reset" title="リセット" aria-label="リセット">↺</button>
   </div>
 
   <div class="pomodoro-dots" id="dots"></div>
 
   <div class="settings">
-    <button class="settings-btn" id="settings-btn">⚙</button>
+    <button type="button" class="settings-btn" id="settings-btn" aria-label="設定">⚙</button>
     <div class="settings-panel" id="settings-panel">
       <label>
         作業時間
